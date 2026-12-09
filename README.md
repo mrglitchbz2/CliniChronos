@@ -225,14 +225,16 @@ docs/
 - A desktop environment supported by PySide6.
 - The Python dependency listed in `requirements.txt` (currently `PySide6==6.7.2`).
 
+### Download the Software in Release Section
+
+### OR
+
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/CliniChronos.git
+git clone https://github.com/mrglitchbz2/CliniChronos.git
 cd CliniChronos
 ```
-
-Replace `<your-username>` and the repository name with your actual GitHub details.
 
 ### 2. Create and activate a virtual environment
 
