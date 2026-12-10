@@ -4,14 +4,7 @@
 
 > Helping patients understand *what to take, when to take it, and for how long* — in a language they can read.
 
-<!-- Replace the screenshot path below after capturing your application's main window. -->
-<p align="center">
-  <img src="docs/images/screenshots/01-main-window.png" alt="CliniChronos main application window" width="900" />
-</p>
-
-<p align="center">
-  <strong>Python</strong> · <strong>PySide6 / Qt</strong> · <strong>Offline Desktop App</strong> · <strong>PDF & Print</strong>
-</p>
+![Hospital](photos/1.png)
 
 ---
 
@@ -28,17 +21,16 @@ A separate, easy-to-read medication schedule can make the instructions easier to
 
 ### The kind of handwritten markings that inspired the idea
 
-The following images are **AI-generated illustrations**, not photographs of a real doctor, clinic, or patient. They are included only to visually explain the problem that motivated the project. Marks such as `||/||`, `0/0`, or `1-0-1` are not universal codes; their meaning can vary. They must never be interpreted without confirmation from the prescribing doctor or pharmacist.
+![Hospital](photos/1-4.jpeg)
 
-<p align="center">
-  <img src="docs/images/medicine-marking-examples.png" alt="Illustrative examples of handwritten medicine markings on blister packs and syrup bottle caps" width="850" />
-</p>
 
-<p align="center">
-  <img src="docs/images/medicine-marking-closeup.png" alt="Close-up illustrative view of handwritten markings on medicine packaging" width="700" />
-</p>
+![Hospital](photos/1-3.jpeg)
 
----
+
+![Hospital](photos/1-2.jpeg)
+
+
+![Hospital](photos/1-1.jpeg)
 
 ## The CliniChronos approach
 
@@ -132,33 +124,27 @@ Add your own screenshots to `docs/images/screenshots/` using the filenames below
 
 ### 1. Main application window
 
-<!-- Screenshot: full application window showing the overall layout and language selector. -->
-![CliniChronos main window](docs/images/screenshots/01-main-window.png)
+![Hospital](photos/1.png)
 
 ### 2. Patient and clinic details
 
-<!-- Screenshot: patient form with clinic name, date, patient details and logo area. Use dummy/demo data only. -->
-![Patient and clinic details form](docs/images/screenshots/02-patient-details.png)
+![Hospital](photos/2.png)
 
-### 3. Medicine entry section
+### 3.
 
-<!-- Screenshot: multiple medicine rows showing dose, duration, food instruction and time slots. -->
-![Medicine entry form](docs/images/screenshots/03-medicine-entry.png)
+![Hospital](photos/3.png)
 
-### 4. Language selection
+### 4.
 
-<!-- Screenshot: language dropdown open or the same form displayed in Hindi or another supported language. -->
-![Language selection](docs/images/screenshots/04-language-selection.png)
+![Hospital](photos/4.png)
 
-### 5. Schedule preview
+### 5.
 
-<!-- Screenshot: generated preview before printing or saving as PDF. -->
-![Generated schedule preview](docs/images/screenshots/05-schedule-preview.png)
+![Hospital](photos/5.png)
 
-### 6. Exported PDF
+### 6.
 
-<!-- Screenshot: exported A4 PDF opened in a PDF viewer. Use dummy/demo patient data only. -->
-![Exported PDF schedule](docs/images/screenshots/06-exported-pdf.png)
+![Hospital](photos/6.png)
 
 > **Privacy note for screenshots:** Use fictional patient names and sample information. Never publish identifiable patient data, real prescriptions, phone numbers, addresses, or medical records in public repository screenshots.
 
