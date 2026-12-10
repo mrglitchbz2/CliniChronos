@@ -120,8 +120,6 @@ The language selector changes the translated labels used by the application and 
 
 ## Screenshots
 
-Add your own screenshots to `docs/images/screenshots/` using the filenames below. The image references are already placed here; GitHub will display each screenshot once the corresponding file is added.
-
 ### 1. Main application window
 
 ![Hospital](photos/1.png)
