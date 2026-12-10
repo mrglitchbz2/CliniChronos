@@ -144,8 +144,6 @@ The language selector changes the translated labels used by the application and 
 
 ![Hospital](photos/6.png)
 
-> **Privacy note for screenshots:** Use fictional patient names and sample information. Never publish identifiable patient data, real prescriptions, phone numbers, addresses, or medical records in public repository screenshots.
-
 ---
 
 ## Current implementation note
