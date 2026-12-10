@@ -145,15 +145,6 @@ The language selector changes the translated labels used by the application and 
 ![Hospital](photos/6.png)
 
 ---
-
-## Current implementation note
-
-The codebase includes a day-wise calendar builder that calculates dates and active medicine time slots from the treatment start date and each medicine's duration. In the current version, however, the printable HTML/PDF preview presents a **medicine-wise schedule table** (medicine, dose, time of day, food instruction, and duration); it does not yet render a full date-by-date calendar grid.
-
-The full visual calendar layout is therefore a natural next improvement. This README describes the current working features separately from that planned presentation enhancement.
-
----
-
 ## Technology stack
 
 - **Python** — application logic.
