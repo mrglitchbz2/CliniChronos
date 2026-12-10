@@ -173,19 +173,6 @@ CliniChronos/
 ├── requirements.txt
 ├── CliniChronos.spec
 └── README.md
-
-# Suggested documentation assets to add for GitHub:
-docs/
-└── images/
-    ├── medicine-marking-examples.png
-    ├── medicine-marking-closeup.png
-    └── screenshots/
-        ├── 01-main-window.png
-        ├── 02-patient-details.png
-        ├── 03-medicine-entry.png
-        ├── 04-language-selection.png
-        ├── 05-schedule-preview.png
-        └── 06-exported-pdf.png
 ```
 
 ---
